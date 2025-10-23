@@ -1,0 +1,38 @@
+# =========================
+# React / Frontend
+# =========================
+
+# dependencies
+/njtfront/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/njtfront/coverage
+
+# production
+/njtfront/build
+
+# misc
+.DS_Store
+/njtfront/.env.local
+/njtfront/.env.development.local
+/njtfront/.env.test.local
+/njtfront/.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# Spring / Backend
+# =========================
+
+# compiled class files
+/springback/target/
+
+# log files
+/springback/*.log
+
+# environment files
+/springback/.env
